@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #F9E9C8; /* soft beige */
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* NAVIGATION */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #2E8B57; /* green */
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .logo h2 {
+      font-size: 30px;
+      font-weight: bold;
+      color: #F4C430; /* yellow gold */
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul a {
+      text-decoration: none;
+      color: #F4C430;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav ul a:hover {
+      background-color: #F4C430;
+      color: #1F1F1F;
+    }
+
+    /* SECTION TITLE */
+    .section-title {
+      text-align: center;
+      font-size: 48px;
+      color: #2E8B57;
+      margin: 40px 0 30px 0;
+      font-weight: 700;
+    }
+
+    /* CHARACTER SECTIONS */
+    .character-section {
+      background-color: #fff;
+      border-left: 8px solid #2E8B57;
+      border-radius: 10px;
+      width: 80%;
+      margin: 15px auto;
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .character-section img {
+      width: 200px;
+      height: 120px;
+      border-radius: 10px;
+      margin-right: 30px;
+      object-fit: cover;
+      border: 3px solid #F4C430;
+    }
+
+    .character-info h3 {
+      font-size: 24px;
+      color: #2E8B57;
+      margin-bottom: 8px;
+    }
+
+    .character-info p {
+      font-size: 18px;
+      color: #3F3F3F;
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 800px) {
+      .character-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .character-section img {
+        margin: 0 0 15px 0;
+      }
+
+      .character-info h3 {
+        font-size: 22px;
+      }
+
+      .character-info p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">
+      <h2>Chasing in the Wild</h2>
+    </div>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="gallery.html">GALLERY</a></li>
+    </ul>
+  </nav>
+
+  <h1 class="section-title">Characters</h1>
+
+  <div class="character-section">
+    <img src="gallery/Amora.jpg" alt="Hyacinth Callado">
+    <div class="character-info">
+      <h3>Hyacinth Callado as Amora Elyse Ledezma</h3>
+      <p>A cheerful yet strong-willed cheerleader learning about love, friendship, and self-growth amidst the struggles of university life.</p>
+    </div>
+  </div>
+
+  <div class="character-section">
+    <img src="gallery/sebastian.jpg" alt="Gab Lagman">
+    <div class="character-info">
+      <h3>Gab Lagman as Sebastian Vincent Camero</h3>
+      <p>A calm and passionate basketball captain whose quiet strength and sincerity make him Elyse’s perfect match.</p>
+    </div>
+  </div>
+
+  <div class="character-section">
+    <img src="gallery/ciandre.jpg" alt="Jairus Aquino">
+    <div class="character-info">
+      <h3>Jairus Aquino as Ciandre Lopez</h3>
+      <p>Elyse’s protective yet wounded brother, struggling with his father’s abuse while trying to keep his family together.</p>
+    </div>
+  </div>
+
+  <div class="character-section">
+    <img src="gallery/natasha.jpg" alt="Heaven Peralejo">
+    <div class="character-info">
+      <h3>Heaven Peralejo as Louisse Natasha Valeria</h3>
+      <p>Elegant and fierce, Louisse is a woman of pride and heart, torn between love, friendship, and finding her true self.</p>
+    </div>
+  </div>
+
+  <div class="character-section">
+    <img src="gallery/larkin.jpg" alt="Wilbert Ross">
+    <div class="character-info">
+      <h3>Wilbert Ross as Larkin Sanchez</h3>
+      <p>The light of the group, bringing humor, warmth, and loyalty while facing his own hidden struggles.</p>
+    </div>
+  </div>
+</body>
+</html>

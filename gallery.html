@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #F9E9C8; /* soft beige background from poster */
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* NAVIGATION BAR */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #2E8B57; /* soft green from cheer uniform */
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-container img {
+      height: 80px;
+      margin-right: 10px;
+    }
+
+    .logo-container h2 {
+      color: #F4C430; /* warm gold text */
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul a {
+      text-decoration: none;
+      color: #F4C430;
+      font-weight: bold;
+      font-size: 20px;
+      padding: 8px 16px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav ul a:hover {
+      background-color: #F5C542;
+      color: #1F1F1F;
+    }
+
+    /* GALLERY SECTION */
+    h1 {
+      font-size: 42px;
+      color: #2E8B57;
+      text-align: center;
+      margin: 40px 0 20px 0;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: 0 auto 50px auto;
+    }
+
+    .card {
+      background-color: #FFFFFF;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease;
+      overflow: hidden;
+      padding-bottom: 10px;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    video {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-bottom: 2px solid #2E8B57;
+    }
+
+    .card p {
+      color: #3F3F3F;
+      font-size: 18px;
+      padding: 10px 0;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 32px;
+      }
+      .card p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo-container">
+      <h2>Chasing in the Wild 🎬</h2>
+    </div>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="gallery.html">GALLERY</a></li>
+    </ul>
+  </nav>
+
+  <section id="my-gallery">
+    <h1>Video Gallery</h1>
+    <div class="grid-container">
+
+      <div class="card">
+        <video controls>
+          <source src="gallery/hygab11.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p>Scenes from Chasing in the Wild</p>
+      </div>
+
+      <div class="card">
+        <video controls>
+          <source src="gallery/arkino.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p>Arkin and Sevi Moments</p>
+      </div>
+
+      <div class="card">
+        <video controls>
+          <source src="gallery/champion.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p>University Championship Scene</p>
+      </div>
+
+      <div class="card">
+        <video controls>
+          <source src="gallery/ciandre and ely.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p>Ciandre and Elyse Moments</p>
+      </div>
+
+      <div class="card">
+        <video controls>
+          <source src="gallery/ely.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p>Elyse’s Highlight Scene</p>
+      </div>
+
+      <div class="card">
+        <video controls>
+          <source src="gallery/necklace.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p>The Necklace Scene</p>
+      </div>
+
+      <div class="card">
+        <video controls>
+          <source src="gallery/valeria.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p>Louisse Natasha Valeria Moments</p>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>

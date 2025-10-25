@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chasing in the Wild | Home</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: 100vh;
+      background-color: #F9E9C8; /* soft beige from poster lights */
+    }
+
+    /* NAVIGATION */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #2E8B57; /* green from cheerleader outfit */
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-container img {
+      height: 100px;
+      margin-right: 10px;
+    }
+
+    .logo-container h2 {
+      font-size: 35px;
+      font-weight: bold;
+      color: #F4C430; /* warm yellow */
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin: 0 10px;
+      font-size: 20px;
+    }
+
+    nav ul a {
+      text-decoration: none;
+      color: #F4C430; /* yellow links */
+      font-weight: bold;
+      padding: 10px 18px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav ul a:hover {
+      background-color: #F5C542;
+      color: #1F1F1F;
+    }
+
+    /* ABOUT SECTION */
+    .about-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px;
+      margin-left: 40px;
+    }
+
+    .details {
+      flex: 1;
+      padding-right: 200px;
+    }
+
+    .about-image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* POSTER-LIKE TITLE STYLE */
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 70px;
+      color: #F4C430; /* warm yellow-gold */
+      letter-spacing: 1px;
+      line-height: 1.2;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* soft shadow only */
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #3F3F3F;
+      margin-top: 20px;
+      text-align: justify;
+    }
+
+    .details a {
+      background: #F4C430;
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 20px;
+      font-weight: bold;
+      margin-top: 30px;
+      display: inline-block;
+      border-radius: 5px;
+      transition: 0.3s;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .details a:hover {
+      background: #2E8B57;
+    }
+
+    .about-image img {
+      max-width: 350px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 900px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+        margin-left: 0;
+        padding: 40px 20px;
+      }
+
+      .details {
+        padding-right: 0;
+      }
+
+      h1 {
+        font-size: 55px;
+      }
+
+      .about-image img {
+        margin-top: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="logo-container">
+      <h2>Chasing in the Wild</h2>
+    </div>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="gallery.html">GALLERY</a></li>
+    </ul>
+  </nav>
+
+  <section class="about-section">
+    <div class="details">
+      <h1></h1>
+      <p>
+        "Chasing in the Wild" tells the story of Amora Elyse Ledezma, a vibrant cheerleader, 
+        and Sebastian "Sevi" Vincent Camero, a hardworking basketball captain. Written by 
+        Gwy Saludes (4reuminct) and first published on Wattpad, their initial meeting sparks 
+        a captivating connection. Set against the backdrop of university life, their relationship 
+        unfolds, revealing the challenges they face. Sevi balances athletics and family, while 
+        Elyse navigates social expectations. They find solace in each other, bridging their 
+        different worlds. The novel explores themes of social class, personal growth, and 
+        the power of love. It follows Elyse and Sevi as they chase their dreams and overcome 
+        obstacles together. Ultimately, "Chasing in the Wild" culminates in a heartwarming 
+        conclusion. Its popularity led to a Philippine television adaptation in 2024, 
+        starring Gab Lagman and Hyacinth Callado.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="gallery/Hygab1.jpg" alt="Chasing in the Wild Poster">
+    </div>
+  </section>
+</body>
+</html>
